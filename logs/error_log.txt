@@ -1,0 +1,61 @@
+[2024-11-11 01:15:54] Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'score' in 'field list'
+[2024-11-11 01:16:45] Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'score' in 'field list'
+[2024-11-11 01:17:15] Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'score' in 'field list'
+[2024-11-11 01:19:18] Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'score' in 'field list'
+[2024-11-11 01:21:05] Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'courseID' in 'field list'
+[2024-11-11 01:25:08] Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'courseID' in 'field list'
+[2024-11-11 01:46:08] Error: User did not pass the assessment.
+[2024-11-11 01:46:38] Error: User did not pass the assessment.
+[2024-11-11 01:50:54] Error: User did not pass the assessment.
+[2024-11-11 01:54:02] Error: User did not pass the assessment.
+[2024-11-11 01:56:19] Error: User did not pass the assessment.
+[2024-11-11 02:00:36] Error: User did not pass the assessment.
+[2024-11-11 02:01:32] Error: User did not pass the assessment.
+[2024-11-11 02:02:39] Error: User did not pass the assessment.
+[2024-11-11 02:03:46] Error: User did not pass the assessment.
+[2024-11-11 02:03:47] Error: User did not pass the assessment.
+[2024-11-11 02:03:56] Error: User did not pass the assessment.
+[2024-11-11 02:05:20] Error: User did not pass the assessment.
+[2024-11-11 02:08:37] Error: User did not pass the assessment.
+[2024-11-11 02:08:39] Error: User did not pass the assessment.
+[2024-11-11 02:08:39] Error: User did not pass the assessment.
+[2024-11-11 02:08:41] Error: User did not pass the assessment.
+[2024-11-11 02:10:09] Error: User did not pass the assessment.
+[2024-11-11 02:14:25] Error: User did not pass the assessment.
+[2024-11-11 02:14:37] Error: User did not pass the assessment.
+[2024-11-11 02:14:49] Error: User did not pass the assessment.
+[2024-11-11 02:14:50] Error: User did not pass the assessment.
+[2024-11-11 02:21:21] Error: No score found for this assessment.
+[2024-11-11 02:21:43] Error: No score found for this assessment.
+[2024-11-11 02:22:13] Error: No score found for this assessment.
+[2024-11-11 02:22:14] Error: No score found for this assessment.
+[2024-11-11 02:25:53] Error: No scoreID found for this assessment.
+[2024-11-11 02:28:19] Error: No scoreID found for this assessment.
+[2024-11-11 02:29:06] Error: No scoreID found for this assessment.
+[2024-11-11 02:29:48] Error: No scoreID found for this assessment.
+[2024-11-11 02:31:36] Error: No scoreID found for this assessment.
+[2024-11-11 02:32:02] Error: No scoreID found for this assessment.
+[2024-11-11 02:33:19] Error: User or assessment not found.
+[2024-11-11 02:33:46] Error: User or assessment not found.
+[2024-11-11 02:35:24] Error: No scoreID found for this assessment.
+[2024-11-11 02:37:06] User found: ROSE DELA CRUZ
+[2024-11-11 02:37:06] No scoreID found for assessmentID:  and personID: 17
+[2024-11-11 02:37:06] Error: No scoreID found for this assessment.
+[2024-11-11 02:38:26] User found: ROSE DELA CRUZ
+[2024-11-11 02:38:26] No scoreID found for assessmentID:  and personID: 17
+[2024-11-11 02:38:26] Error: No scoreID found for this assessment.
+[2024-11-11 02:40:13] User found: ROSE DELA CRUZ
+[2024-11-11 02:40:13] No scoreID found for assessmentID:  and personID: 17
+[2024-11-11 02:40:13] Error: No scoreID found for this assessment.
+[2024-11-11 02:42:51] User found: ROSE DELA CRUZ
+[2024-11-11 02:42:51] ScoreID found: 3
+[2024-11-11 02:42:51] Assessment data: Score = 5, Total Questions = 5
+[2024-11-11 02:42:51] HTML Content prepared for PDF generation
+[2024-11-11 02:42:51] Error: Parent table not found for table cell
+[2024-11-11 02:43:01] User found: ROSE DELA CRUZ
+[2024-11-11 02:43:01] ScoreID found: 3
+[2024-11-11 02:43:01] Assessment data: Score = 5, Total Questions = 5
+[2024-11-11 02:43:01] HTML Content prepared for PDF generation
+[2024-11-11 02:43:02] Error: Parent table not found for table cell
+[2024-11-11 06:18:30] Error: No scoreID found for this assessment.
+[2024-11-11 06:18:31] Error: No scoreID found for this assessment.

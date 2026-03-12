@@ -1,0 +1,86 @@
+	.profiler {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+	    float: left;
+	    margin: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+	.profiled {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+	    float: left;
+	    margin: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .profile-header img {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            border: 3px solid #4CAF50;
+        }
+        .profile-header h2 {
+            margin: 10px 0 5px;
+            font-size: 28px;
+            color: #333;
+        }
+        .profile-header p {
+            margin: 0;
+            color: #777;
+        }
+        .profile-details {
+            margin: 20px 0;
+        }
+        .profile-details h3 {
+            margin: 10px 0;
+            color: #4CAF50;
+            font-size: 22px;
+        }
+        .profile-details p {
+            color: #555;
+            line-height: 1.6;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .skill {
+            background-color: #e7f3fe;
+            border: 1px solid #2196F3;
+            border-radius: 5px;
+            padding: 8px 12px;
+            color: #2196F3;
+            font-weight: bold;
+        }
+        .contact-info {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #e9ecef;
+            border-radius: 5px;
+        }
+        .contact-info h3 {
+            margin: 0 0 10px;
+            color: #4CAF50;
+        }
+        .contact-info p {
+            margin: 5px 0;
+            color: #333;
+        }
+        @media (max-width: 600px) {
+            .profile-container {
+                padding: 15px;
+            }
+            .profile-header img {
+                width: 100px;
+                height: 100px;
+            }
+        }
